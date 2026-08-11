@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+.svelte-kit/
+build/
+dist/
+.vercel/
+
+# personal data
+dataset/
+
+# env files
+.env
+.env.*
+!.env.example
+
+# os
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# misc
+*.log
+npm-debug.log*

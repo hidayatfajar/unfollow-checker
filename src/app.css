@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+	--color-primary: #F43F5E;
+	--color-primary-light: #FB7185;
+	--color-primary-dark: #E11D48;
+	--color-dark-bg: #1A1013;
+	--color-dark-card: #231519;
+}
+
+body {
+	@apply bg-white dark:bg-dark-bg text-slate-900 dark:text-slate-50 font-sans;
+	min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+	width: 6px;
+	height: 6px;
+}
+
+::-webkit-scrollbar-track {
+	@apply bg-slate-100 dark:bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+	@apply bg-slate-300 dark:bg-slate-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	@apply bg-slate-400 dark:bg-slate-500;
+}
+
+/* Virtual list smooth scrolling */
+.virtual-list {
+	scroll-behavior: smooth;
+	will-change: transform;
+}
